@@ -19,5 +19,5 @@ We are always looking for more volunteers to help with coding, write documentati
 ## Getting Started ##
 
 Download the latest version, or choose from previous available versions on the [releases page](https://github.com/dborth/vbagx/releases).
-Find out how to install and run the emulator on the [Getting Started](https://github.com/dborth/vbagx/wiki/GettingStarted) page.
+Find out how to install and run the emulator on the [Getting Started](https://github.com/dborth/vbagx/wiki/Getting-Started) page.
 You can also [checkout](https://github.com/dborth/vbagx) the latest revision and [compile](https://github.com/dborth/vbagx/wiki/Compiling) it yourself.
