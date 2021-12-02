@@ -2,6 +2,8 @@ A Game Boy/Game Boy Color/Game Boy Advance emulator based on VBA-M, ported to th
 
 We are always looking for more volunteers to help with coding, write documentation, translations, or anything.  Contact us if you wish to help.
 
+## Compatibility lists ##
+
 ## Features ##
 
   * Wiimote, Nunchuk, Classic, and Gamecube controller support
