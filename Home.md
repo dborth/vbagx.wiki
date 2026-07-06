@@ -7,15 +7,23 @@ We are always looking for more volunteers to help with coding, write documentati
 
 ## Features ##
 
-  * Wiimote, Nunchuk, Classic, and Gamecube controller support
-  * SRAM and State saving
-  * IPS/UPS/PPF patch support
-  * Custom controller configurations
-  * SD, USB, DVD, SMB, Zip, and 7z support
-  * Compatibility based on [VBA-M r927](http://sourceforge.net/projects/vbam/)
-  * MEM2 ROM Storage for fast access
-  * Auto frame skip for those core heavy games
-  * Turbo speed, video zooming, widescreen, and unfiltered video options
+* Wiimote, Nunchuk, Classic, Wii U Pro, and Gamecube controller support
+* Wii U GamePad support (requires homebrew injection into Wii U VC title)
+* Rotation sensors, Solar sensors, and Rumble support
+* Optional special Wii controls built-in for some games
+* SRAM and State saving
+* IPS/UPS patch support
+* Custom controller configurations
+* SD, USB, DVD, SMB, Zip, and 7z support
+* Compatibility based on VBA-M r1231
+* MEM2 ROM Storage for fast access
+* Auto frame skip (optional) for those core heavy games
+* Turbo speed, video zooming, widescreen, unfiltered, and 240p video options
+* Video filters - hq2x, Scale2x, Scanlines, 2xBR, DDT
+* Native loading/saving of ROMS and SRAM from Goomba (a GB emulator for GBA)
+* Screenshots can be displayed on the main menu
+* Fixed pixel ratio mode (1x, 2x, and 3x)
+* Borders (from Super Game Boy games or custom from .png)
 
 ## Getting Started ##
 
